@@ -27,7 +27,7 @@ llm = ["litellm>=1.52", "langfuse>=2.0"]
 mcp = ["mcp>=1.2"]
 # The fine-tune stack. Heavy; only needed to (re)train the classifier.
 ml = [
-    "torch>=2.4",
+    "torch>=2.13.0",
     "transformers>=4.45",
     "peft>=0.13",
     "datasets>=3.0",
